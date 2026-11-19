@@ -1,0 +1,17 @@
+{
+  "project": "NexusDemo",
+  "customBuildName": "NexusDemo - E-commerce",
+  "devices": [
+    "Samsung Galaxy S23-13.0",
+    "Google Pixel 8-14.0"
+  ],
+  "deviceLogs": true,
+  "networkLogs": true,
+  "video": true,
+  "clearPackageData": "true",
+  "enableBiometric": "true",
+  "gpsLocation": "12.9716,77.5946",
+  "instrumentationOptions": {
+    "otpPhone": "1234567890"
+  }
+}

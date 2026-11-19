@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DemoBank" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/demobank_blue</item>
+        <item name="colorPrimaryDark">@color/demobank_blue</item>
+        <item name="colorAccent">@color/demobank_teal</item>
+        <item name="android:statusBarColor">@color/demobank_blue</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>

@@ -1,0 +1,40 @@
+# Project-wide .gitignore for DemoBank
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+/browserstack/reports/
+.env
+.env.*
+
+# Local editor / tool settings (may hold personal credentials)
+.vscode/
+.claude/settings.local.json
+.kotlin/
+
+# Signing material — never commit
+*.jks
+*.keystore
+*.p12
+*.pem
+*.mobileprovision
+
+# iOS build output
+ios-app/build/
+DerivedData/
+xcuserdata/

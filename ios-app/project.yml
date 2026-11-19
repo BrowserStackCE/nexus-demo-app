@@ -1,0 +1,33 @@
+name: NexusDemo
+options:
+  bundleIdPrefix: com.demobank
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+settings:
+  base:
+    MARKETING_VERSION: "2.9.10"
+    CURRENT_PROJECT_VERSION: "30"
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+targets:
+  NexusDemo:
+    type: application
+    platform: iOS
+    sources:
+      - path: NexusDemo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.demobank.app
+        INFOPLIST_KEY_CFBundleDisplayName: Nexus Demo
+        INFOPLIST_KEY_NSCameraUsageDescription: Camera is used for profile photos, KYC, and BrowserStack image injection demos.
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: Microphone is used for video and audio injection demos.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: Photo library is used to upload profile and KYC documents.
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: Location is used for branch locator and GPS demo features.
+        INFOPLIST_KEY_NSFaceIDUsageDescription: Biometrics are used to authorize transfers and checkout.
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    scheme:
+      testTargets: []
