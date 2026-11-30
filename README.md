@@ -12,6 +12,16 @@ in how the profile photo is added:
 | `shopWithCameraPhoto` | **Capture Image** (the phone camera) |
 | `shopWithGalleryPhoto` | **Upload from Gallery** |
 
+### Other versions of the app
+
+The same app also exists for iOS + Android in two cross-platform frameworks, with the same
+screen text and test IDs:
+
+| Folder | Framework | Test with |
+|---|---|---|
+| [`react-native-app/`](react-native-app/README.md) | React Native (Expo) | Detox, Appium |
+| [`flutter-app/`](flutter-app/README.md) | Flutter | `integration_test`, Appium |
+
 ---
 
 ## Run from GitHub (recommended, no Android Studio needed)
